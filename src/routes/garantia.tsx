@@ -3,7 +3,7 @@ import { LegalPage } from "@/components/legal-page";
 
 const title = "Garantia e reembolso | Fábrica de Mimos de Natal";
 const description =
-  "Conheça a garantia de 7 dias e as condições de reembolso das versões básica e completa.";
+  "Conheça a garantia de 7 dias e as condições de reembolso das edições Essencial e Completa.";
 export const Route = createFileRoute("/garantia")({
   head: () => ({
     meta: [
@@ -21,13 +21,13 @@ function Guarantee() {
   return (
     <LegalPage
       title="Garantia e reembolso"
-      intro="Queremos que você escolha seu material digital com tranquilidade. Esta garantia vale para as duas versões da Fábrica de Mimos de Natal."
+      intro="Queremos que você escolha seu material digital com tranquilidade. Esta garantia vale para as duas edições da Fábrica de Mimos de Natal."
     >
       <h2>7 dias para solicitar seu reembolso</h2>
       <p>
         Você pode solicitar o reembolso integral do valor pago pelo produto em até 7 dias após a
-        compra, sem precisar apresentar justificativa. A garantia se aplica tanto à versão básica de
-        R$ 10,00 quanto à versão completa de R$ 19,90.
+        compra, sem precisar apresentar justificativa. A garantia se aplica à Edição Essencial, de
+        R$ 8,90, e à Edição Completa, de R$ 15,90.
       </p>
       <h2>Como solicitar</h2>
       <p>
@@ -51,9 +51,9 @@ function Guarantee() {
       </p>
       <h2>Seus direitos permanecem</h2>
       <p>
-        Esta garantia não limita os direitos previstos na legislação aplicável, inclusive em caso de
-        problemas no acesso ou no conteúdo entregue. Não há garantia adicional de renda, vendas ou
-        resultados com o uso dos moldes.
+        Esta garantia não limita os direitos previstos na legislação aplicável, inclusive em caso
+        de problemas no acesso ou no conteúdo entregue. Não há garantia adicional de renda, vendas
+        ou resultados com o uso dos moldes.
       </p>
     </LegalPage>
   );
