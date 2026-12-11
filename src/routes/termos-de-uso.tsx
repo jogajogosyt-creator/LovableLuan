@@ -25,10 +25,14 @@ function Terms() {
     >
       <h2>1. Produto digital e versões</h2>
       <p>
-        Não há envio de produto físico. A versão básica, de R$ 10,00, inclui o ebook, 30 moldes
-        principais, 60 versões de moldes, 8 categorias de projetos e orientações de impressão e
-        montagem. A versão completa, de R$ 19,90, inclui o conteúdo da básica, a Mega Coleção de
-        Embalagens com 30 moldes adicionais e o Kit de Divulgação.
+        Não há envio de produto físico. A Edição Essencial, de R$ 8,90, inclui 30 modelos de
+        criações natalinas, versões coloridas e econômicas dos mesmos modelos, 8 categorias de
+        projetos, orientações gerais de impressão e montagem e licença comercial para venda das
+        peças físicas montadas. A Edição Completa, de R$ 15,90, inclui 150 modelos, versões
+        coloridas e econômicas dos mesmos modelos, 8 categorias, catálogo visual, orientações de
+        impressão e montagem, guia de precificação e licença comercial para venda das peças físicas
+        montadas. As versões coloridas e econômicas são alternativas de impressão dos mesmos
+        modelos, não projetos adicionais.
       </p>
       <p>
         Impressora, papel, tinta, ferramentas e outros materiais de montagem não estão incluídos. As
@@ -45,8 +49,9 @@ function Terms() {
       <h2>3. O que você pode fazer</h2>
       <p>
         Você pode imprimir e utilizar os moldes para criar peças para uso pessoal, presentear e
-        vender as peças físicas que produzir. A compra concede uma licença de uso ao comprador, não
-        a propriedade dos arquivos ou dos direitos autorais.
+        vender as peças físicas que produzir, conforme a licença comercial incluída nas duas
+        edições. A compra concede uma licença de uso ao comprador, não a propriedade dos arquivos ou
+        dos direitos autorais.
       </p>
       <h2>4. O que não é permitido</h2>
       <p>
@@ -57,10 +62,10 @@ function Terms() {
       </p>
       <h2>5. Produção e resultados</h2>
       <p>
-        O resultado das peças depende da impressão, dos materiais e da montagem. O Kit de Divulgação
-        oferece sugestões, não uma promessa de vendas, renda ou resultados financeiros. Se vender
-        peças físicas, você é responsável pela qualidade, segurança e informações fornecidas aos
-        seus clientes.
+        O resultado das peças depende da impressão, dos materiais e da montagem. O guia de
+        precificação oferece orientação, não uma promessa de vendas, renda ou resultados
+        financeiros. Se vender peças físicas, você é responsável pela qualidade, segurança e
+        informações fornecidas aos seus clientes.
       </p>
       <h2>6. Garantia</h2>
       <p>
